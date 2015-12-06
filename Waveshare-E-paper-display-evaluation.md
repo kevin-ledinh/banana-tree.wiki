@@ -6,3 +6,5 @@
   * 96mA average for clearing
   * 44mA for Idle mode (running but not in STOP mode)
   * 2.7mA in STOP mode
+
+TODO: check peak consumption.
